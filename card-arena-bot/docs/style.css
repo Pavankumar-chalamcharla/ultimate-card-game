@@ -1,0 +1,23 @@
+:root { --bg:#0f1117; --panel:#1a1d27; --line:#2b3040; --text:#e8eaf0; --dim:#9aa1b5; --accent:#7c4dff; --good:#2ecc71; --warn:#f5a623; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.4 system-ui, sans-serif; }
+#app { max-width:520px; margin:0 auto; padding:16px; }
+h1 { font-size:24px; margin:8px 0 4px; } h2 { font-size:18px; margin:16px 0 8px; }
+.dim { color:var(--dim); } .center { text-align:center; }
+.panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px; margin:12px 0; }
+input { width:100%; padding:12px; border-radius:10px; border:1px solid var(--line); background:#0b0d13; color:var(--text); font-size:16px; margin:6px 0; }
+button { cursor:pointer; border:0; border-radius:10px; padding:12px 14px; font-size:16px; background:var(--accent); color:#fff; width:100%; margin:6px 0; }
+button.alt { background:#2b3040; } button.good { background:var(--good); color:#06260f; }
+button:disabled { opacity:.45; cursor:default; }
+.code { font:700 34px/1 monospace; letter-spacing:6px; text-align:center; margin:6px 0; }
+.row { display:flex; gap:8px; } .row > * { flex:1; }
+.chip { display:inline-block; padding:4px 10px; border-radius:99px; background:#2b3040; margin:2px 4px 2px 0; font-size:14px; }
+.chip.chal { background:var(--accent); }
+.card { border-radius:16px; padding:14px; background:linear-gradient(160deg,#2a2150,#14172a); border:1px solid #4b3fa0; }
+.card h3 { margin:0; font-size:20px; } .card .meta { color:var(--dim); font-size:13px; margin-bottom:8px; }
+.stat { display:flex; align-items:center; gap:8px; width:100%; text-align:left; background:transparent; border:1px solid transparent; border-radius:8px; padding:6px 8px; margin:2px 0; color:var(--text); }
+.stat.click { border-color:#6b5bd6; background:#ffffff0d; }
+.stat span.l { width:84px; } .stat span.v { width:30px; text-align:right; font-weight:700; }
+.bar { flex:1; height:8px; background:#0b0d13; border-radius:6px; overflow:hidden; } .bar i { display:block; height:100%; background:linear-gradient(90deg,#7c4dff,#2ecc71); }
+.win { color:var(--good); font-weight:700; } .warn { color:var(--warn); }
+#toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#000c; padding:10px 16px; border-radius:10px; display:none; max-width:90%; }

@@ -1,0 +1,19 @@
+{
+  "name": "ultimate-card-arena-bot",
+  "version": "1.0.0",
+  "description": "Ultimate Card Arena - multiplayer character-stat card game as a Telegram bot",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "dependencies": {
+    "grammy": "^1.30.0"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}
